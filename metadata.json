@@ -1,0 +1,6 @@
+{
+  "name": "TripSplit - Smart Group Trip & Expense Management",
+  "description": "Production-grade group travel expense management platform with intelligent splitting (Equal, Custom, Percentage, Share-based), automated settlement calculation, paise-precision balances, and real-time trip financial dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,565 @@
+{
+  "users": [
+    {
+      "id": "usr_rahul",
+      "email": "rahul@example.com",
+      "passwordHash": "6c3de722890929cacbf329153633e56a2639704b119822d6ddc5adca4405da497fb4e067bc70c6fe24e82583bd52990a883b17e77d314642c196d3b1758d52e0",
+      "salt": "5b7eb1871e554c138750145683ac15e8",
+      "fullName": "Rahul Sharma",
+      "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=120&auto=format&fit=crop&q=80",
+      "createdAt": "2026-11-01T08:00:00.000Z"
+    },
+    {
+      "id": "usr_avyakt",
+      "email": "avyaktn@gmail.com",
+      "passwordHash": "da698861d486ddce8c033653a719f0599ae84630c0a374a2883a608c0689e58e2306e684631951bc748d1c55cdf494f0820bd2b243175b0ca6432de9c9e0a1a7",
+      "salt": "d26e182ee22fb423b33f7f828e06f1c2",
+      "fullName": "Avyakt Narayanan",
+      "avatarUrl": "https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=120&auto=format&fit=crop&q=80",
+      "createdAt": "2026-11-01T08:00:00.000Z"
+    }
+  ],
+  "trips": [
+    {
+      "id": "trip_goa_2026",
+      "title": "Goa Adventure 2026",
+      "destination": "Goa, India",
+      "status": "ongoing",
+      "currency": "INR",
+      "startDate": "2026-11-08",
+      "endDate": "2026-11-13",
+      "createdBy": "usr_rahul",
+      "createdAt": "2026-11-08T09:00:00.000Z",
+      "updatedAt": "2026-11-11T13:34:11.005Z",
+      "invitationToken": "goa-invite-friends-2026",
+      "coverImage": "/src/assets/images/goa_coastal_beach_1794329229038.jpg",
+      "budgetPaise": 2600000
+    },
+    {
+      "title": "Kerala Backwaters Trip",
+      "destination": "Alleppey, Kerala",
+      "status": "upcoming",
+      "currency": "INR",
+      "createdBy": "usr_rahul",
+      "coverImage": "/src/assets/images/mountain_roadtrip_scenic_1794329249436.jpg",
+      "id": "trip_e780ff5db07a5966",
+      "invitationToken": "31f40d2d6e306d45c0caae1e",
+      "createdAt": "2026-11-11T13:49:46.034Z",
+      "updatedAt": "2026-11-11T13:49:46.034Z"
+    }
+  ],
+  "participants": [
+    {
+      "id": "part_rahul",
+      "tripId": "trip_goa_2026",
+      "userId": "usr_rahul",
+      "name": "Rahul",
+      "email": "rahul@example.com",
+      "isCreator": true,
+      "joinedAt": "2026-11-08T09:00:00.000Z",
+      "upiId": "rahul@okhdfcbank"
+    },
+    {
+      "id": "part_avyakt",
+      "tripId": "trip_goa_2026",
+      "userId": "usr_avyakt",
+      "name": "Avyakt",
+      "email": "avyaktn@gmail.com",
+      "isCreator": false,
+      "joinedAt": "2026-11-08T09:05:00.000Z",
+      "upiId": "avyakt@okaxis"
+    },
+    {
+      "id": "part_karan",
+      "tripId": "trip_goa_2026",
+      "userId": null,
+      "name": "Karan",
+      "email": null,
+      "isCreator": false,
+      "joinedAt": "2026-11-08T09:10:00.000Z"
+    },
+    {
+      "id": "part_aditya",
+      "tripId": "trip_goa_2026",
+      "userId": null,
+      "name": "Aditya",
+      "email": null,
+      "isCreator": false,
+      "joinedAt": "2026-11-08T09:10:00.000Z"
+    },
+    {
+      "id": "part_rohan",
+      "tripId": "trip_goa_2026",
+      "userId": null,
+      "name": "Rohan",
+      "email": null,
+      "isCreator": false,
+      "joinedAt": "2026-11-08T09:10:00.000Z"
+    },
+    {
+      "id": "part_3b5e21aef2df",
+      "tripId": "trip_e780ff5db07a5966",
+      "userId": "usr_rahul",
+      "name": "Rahul Sharma",
+      "email": "rahul@example.com",
+      "isCreator": true,
+      "joinedAt": "2026-11-11T13:49:46.034Z"
+    },
+    {
+      "id": "part_10ae01a4163e",
+      "tripId": "trip_e780ff5db07a5966",
+      "userId": null,
+      "name": "Rahul",
+      "email": null,
+      "isCreator": false,
+      "joinedAt": "2026-11-11T13:49:46.034Z"
+    },
+    {
+      "id": "part_65c1cfdd4719",
+      "tripId": "trip_e780ff5db07a5966",
+      "userId": null,
+      "name": "Avyakt",
+      "email": null,
+      "isCreator": false,
+      "joinedAt": "2026-11-11T13:49:46.034Z"
+    },
+    {
+      "id": "part_07dea92fcdbf",
+      "tripId": "trip_e780ff5db07a5966",
+      "userId": null,
+      "name": "Karan",
+      "email": null,
+      "isCreator": false,
+      "joinedAt": "2026-11-11T13:49:46.034Z"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp_petrol",
+      "tripId": "trip_goa_2026",
+      "title": "Petrol / Fuel",
+      "amountPaise": 500000,
+      "category": "fuel",
+      "paidByParticipantId": "part_rahul",
+      "date": "2026-11-08T10:30:00Z",
+      "description": "Highway petrol station refill",
+      "splitMethod": "equal",
+      "createdByUserId": "usr_rahul",
+      "createdAt": "2026-11-08T10:35:00.000Z",
+      "updatedAt": "2026-11-08T10:35:00.000Z",
+      "splits": [
+        {
+          "id": "split_petrol_part_rahul",
+          "expenseId": "exp_petrol",
+          "participantId": "part_rahul",
+          "sharePaise": 100000
+        },
+        {
+          "id": "split_petrol_part_avyakt",
+          "expenseId": "exp_petrol",
+          "participantId": "part_avyakt",
+          "sharePaise": 100000
+        },
+        {
+          "id": "split_petrol_part_karan",
+          "expenseId": "exp_petrol",
+          "participantId": "part_karan",
+          "sharePaise": 100000
+        },
+        {
+          "id": "split_petrol_part_aditya",
+          "expenseId": "exp_petrol",
+          "participantId": "part_aditya",
+          "sharePaise": 100000
+        },
+        {
+          "id": "split_petrol_part_rohan",
+          "expenseId": "exp_petrol",
+          "participantId": "part_rohan",
+          "sharePaise": 100000
+        }
+      ]
+    },
+    {
+      "id": "exp_hotel",
+      "tripId": "trip_goa_2026",
+      "title": "Beach Resort Hotel",
+      "amountPaise": 800000,
+      "category": "accommodation",
+      "paidByParticipantId": "part_avyakt",
+      "date": "2026-11-08T14:00:00Z",
+      "description": "Sea-facing rooms advance payment",
+      "splitMethod": "custom",
+      "createdByUserId": "usr_avyakt",
+      "createdAt": "2026-11-08T14:15:00.000Z",
+      "updatedAt": "2026-11-08T14:15:00.000Z",
+      "splits": [
+        {
+          "id": "split_h_1",
+          "expenseId": "exp_hotel",
+          "participantId": "part_rahul",
+          "sharePaise": 300000,
+          "splitValue": 300000
+        },
+        {
+          "id": "split_h_2",
+          "expenseId": "exp_hotel",
+          "participantId": "part_avyakt",
+          "sharePaise": 200000,
+          "splitValue": 200000
+        },
+        {
+          "id": "split_h_3",
+          "expenseId": "exp_hotel",
+          "participantId": "part_karan",
+          "sharePaise": 100000,
+          "splitValue": 100000
+        },
+        {
+          "id": "split_h_4",
+          "expenseId": "exp_hotel",
+          "participantId": "part_aditya",
+          "sharePaise": 100000,
+          "splitValue": 100000
+        },
+        {
+          "id": "split_h_5",
+          "expenseId": "exp_hotel",
+          "participantId": "part_rohan",
+          "sharePaise": 100000,
+          "splitValue": 100000
+        }
+      ]
+    },
+    {
+      "id": "exp_food",
+      "tripId": "trip_goa_2026",
+      "title": "Seafood Shack Lunch",
+      "amountPaise": 200000,
+      "category": "food",
+      "paidByParticipantId": "part_avyakt",
+      "date": "2026-11-09T13:30:00Z",
+      "description": "Fish thali and coconut water",
+      "splitMethod": "equal",
+      "createdByUserId": "usr_avyakt",
+      "createdAt": "2026-11-09T14:00:00.000Z",
+      "updatedAt": "2026-11-09T14:00:00.000Z",
+      "splits": [
+        {
+          "id": "split_food_part_rahul",
+          "expenseId": "exp_food",
+          "participantId": "part_rahul",
+          "sharePaise": 40000
+        },
+        {
+          "id": "split_food_part_avyakt",
+          "expenseId": "exp_food",
+          "participantId": "part_avyakt",
+          "sharePaise": 40000
+        },
+        {
+          "id": "split_food_part_karan",
+          "expenseId": "exp_food",
+          "participantId": "part_karan",
+          "sharePaise": 40000
+        },
+        {
+          "id": "split_food_part_aditya",
+          "expenseId": "exp_food",
+          "participantId": "part_aditya",
+          "sharePaise": 40000
+        },
+        {
+          "id": "split_food_part_rohan",
+          "expenseId": "exp_food",
+          "participantId": "part_rohan",
+          "sharePaise": 40000
+        }
+      ]
+    },
+    {
+      "id": "exp_parking",
+      "tripId": "trip_goa_2026",
+      "title": "Beach Parking & Toll",
+      "amountPaise": 30000,
+      "category": "parking",
+      "paidByParticipantId": "part_karan",
+      "date": "2026-11-09T16:00:00Z",
+      "description": "Baga beach toll and parking fee",
+      "splitMethod": "equal",
+      "createdByUserId": "usr_rahul",
+      "createdAt": "2026-11-09T16:10:00.000Z",
+      "updatedAt": "2026-11-09T16:10:00.000Z",
+      "splits": [
+        {
+          "id": "split_parking_part_rahul",
+          "expenseId": "exp_parking",
+          "participantId": "part_rahul",
+          "sharePaise": 6000
+        },
+        {
+          "id": "split_parking_part_avyakt",
+          "expenseId": "exp_parking",
+          "participantId": "part_avyakt",
+          "sharePaise": 6000
+        },
+        {
+          "id": "split_parking_part_karan",
+          "expenseId": "exp_parking",
+          "participantId": "part_karan",
+          "sharePaise": 6000
+        },
+        {
+          "id": "split_parking_part_aditya",
+          "expenseId": "exp_parking",
+          "participantId": "part_aditya",
+          "sharePaise": 6000
+        },
+        {
+          "id": "split_parking_part_rohan",
+          "expenseId": "exp_parking",
+          "participantId": "part_rohan",
+          "sharePaise": 6000
+        }
+      ]
+    },
+    {
+      "id": "exp_shopping",
+      "tripId": "trip_goa_2026",
+      "title": "Flea Market Souvenirs",
+      "amountPaise": 100000,
+      "category": "shopping",
+      "paidByParticipantId": "part_rohan",
+      "date": "2026-11-09T19:00:00Z",
+      "description": "Spices and shirts at Anjuna",
+      "splitMethod": "percentage",
+      "createdByUserId": "usr_rahul",
+      "createdAt": "2026-11-09T19:30:00.000Z",
+      "updatedAt": "2026-11-09T19:30:00.000Z",
+      "splits": [
+        {
+          "id": "split_s_1",
+          "expenseId": "exp_shopping",
+          "participantId": "part_rahul",
+          "sharePaise": 40000,
+          "splitValue": 40
+        },
+        {
+          "id": "split_s_2",
+          "expenseId": "exp_shopping",
+          "participantId": "part_avyakt",
+          "sharePaise": 30000,
+          "splitValue": 30
+        },
+        {
+          "id": "split_s_3",
+          "expenseId": "exp_shopping",
+          "participantId": "part_karan",
+          "sharePaise": 20000,
+          "splitValue": 20
+        },
+        {
+          "id": "split_s_4",
+          "expenseId": "exp_shopping",
+          "participantId": "part_aditya",
+          "sharePaise": 10000,
+          "splitValue": 10
+        }
+      ]
+    },
+    {
+      "id": "exp_activities",
+      "tripId": "trip_goa_2026",
+      "title": "Water Sports & Parasailing",
+      "amountPaise": 150000,
+      "category": "activities",
+      "paidByParticipantId": "part_aditya",
+      "date": "2026-11-10T07:30:00Z",
+      "description": "Morning jet ski and boat ride",
+      "splitMethod": "shares",
+      "createdByUserId": "usr_rahul",
+      "createdAt": "2026-11-10T08:00:00.000Z",
+      "updatedAt": "2026-11-10T08:00:00.000Z",
+      "splits": [
+        {
+          "id": "split_act_1",
+          "expenseId": "exp_activities",
+          "participantId": "part_rahul",
+          "sharePaise": 75000,
+          "splitValue": 2
+        },
+        {
+          "id": "split_act_2",
+          "expenseId": "exp_activities",
+          "participantId": "part_avyakt",
+          "sharePaise": 37500,
+          "splitValue": 1
+        },
+        {
+          "id": "split_act_3",
+          "expenseId": "exp_activities",
+          "participantId": "part_karan",
+          "sharePaise": 37500,
+          "splitValue": 1
+        }
+      ]
+    },
+    {
+      "tripId": "trip_goa_2026",
+      "title": "Test Food Bill",
+      "amountPaise": 100000,
+      "category": "food",
+      "paidByParticipantId": "part_rahul",
+      "date": "2026-11-11",
+      "description": "Test dish",
+      "splitMethod": "custom",
+      "createdByUserId": "usr_avyakt",
+      "id": "exp_ca4d72ef8a52",
+      "createdAt": "2026-11-11T12:19:47.460Z",
+      "updatedAt": "2026-11-11T12:19:47.460Z",
+      "splits": [
+        {
+          "participantId": "part_rahul",
+          "sharePaise": 50000,
+          "id": "split_f8ced2ef2662",
+          "expenseId": "exp_ca4d72ef8a52"
+        },
+        {
+          "participantId": "part_avyakt",
+          "sharePaise": 50000,
+          "id": "split_1783a2544efb",
+          "expenseId": "exp_ca4d72ef8a52"
+        }
+      ]
+    }
+  ],
+  "settlements": [],
+  "invitations": [
+    {
+      "id": "inv_goa_default",
+      "tripId": "trip_goa_2026",
+      "token": "goa-invite-friends-2026",
+      "inviterUserId": "usr_rahul",
+      "expiresAt": "2026-12-31T23:59:59.000Z",
+      "isUsed": false,
+      "createdAt": "2026-11-08T09:00:00.000Z"
+    },
+    {
+      "id": "inv_125fcc2716c0",
+      "tripId": "trip_e780ff5db07a5966",
+      "token": "31f40d2d6e306d45c0caae1e",
+      "inviterUserId": "usr_rahul",
+      "expiresAt": "2027-02-09T13:49:46.034Z",
+      "isUsed": false,
+      "createdAt": "2026-11-11T13:49:46.034Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "act_1",
+      "tripId": "trip_goa_2026",
+      "userId": "usr_rahul",
+      "userName": "Rahul",
+      "actionType": "create_trip",
+      "description": "Created trip \"Goa Adventure 2026\"",
+      "createdAt": "2026-11-08T09:00:00.000Z"
+    },
+    {
+      "id": "act_2",
+      "tripId": "trip_goa_2026",
+      "userId": "usr_rahul",
+      "userName": "Rahul",
+      "actionType": "add_expense",
+      "description": "Added Petrol (₹5,000)",
+      "createdAt": "2026-11-08T10:35:00.000Z"
+    },
+    {
+      "id": "act_3",
+      "tripId": "trip_goa_2026",
+      "userId": "usr_avyakt",
+      "userName": "Avyakt",
+      "actionType": "add_expense",
+      "description": "Added Beach Resort Hotel (₹8,000)",
+      "createdAt": "2026-11-08T14:15:00.000Z"
+    },
+    {
+      "id": "act_48a18f9b7e3b",
+      "tripId": "trip_goa_2026",
+      "userId": "usr_avyakt",
+      "userName": "Avyakt Narayanan",
+      "actionType": "add_expense",
+      "description": "Added \"Test Food Bill\" (₹1,000)",
+      "createdAt": "2026-11-11T12:19:47.460Z"
+    },
+    {
+      "id": "act_2accf83988ed",
+      "tripId": "trip_e780ff5db07a5966",
+      "userId": "usr_rahul",
+      "userName": "Rahul Sharma",
+      "actionType": "create_trip",
+      "description": "Created trip \"Kerala Backwaters Trip\" to Alleppey, Kerala",
+      "createdAt": "2026-11-11T13:49:46.034Z"
+    }
+  ],
+  "packingItems": [
+    {
+      "id": "pack_caaab0e20a47",
+      "tripId": "trip_goa_2026",
+      "title": "Car Aux Cable & Fast Multi-Charger",
+      "category": "electronics",
+      "assignedToParticipantId": "part_karan",
+      "isPacked": true,
+      "createdAt": "2026-11-11T11:55:49.087Z"
+    },
+    {
+      "id": "pack_48e5dde5fb2f",
+      "tripId": "trip_goa_2026",
+      "title": "Emergency Medical Kit & Bandages",
+      "category": "medical",
+      "assignedToParticipantId": "part_avyakt",
+      "isPacked": true,
+      "createdAt": "2026-11-11T11:55:49.087Z"
+    },
+    {
+      "id": "pack_eb16cf6189ee",
+      "tripId": "trip_goa_2026",
+      "title": "Waterproof Bluetooth Party Speaker",
+      "category": "electronics",
+      "assignedToParticipantId": "part_rahul",
+      "isPacked": false,
+      "createdAt": "2026-11-11T11:55:49.087Z"
+    },
+    {
+      "id": "pack_71f9caae4d67",
+      "tripId": "trip_goa_2026",
+      "title": "High SPF Sunscreen & Aloe Gel",
+      "category": "essentials",
+      "assignedToParticipantId": null,
+      "isPacked": true,
+      "createdAt": "2026-11-11T11:55:49.087Z"
+    },
+    {
+      "id": "pack_a471459c1a80",
+      "tripId": "trip_goa_2026",
+      "title": "UNO Cards & Board Games",
+      "category": "entertainment",
+      "assignedToParticipantId": null,
+      "isPacked": false,
+      "createdAt": "2026-11-11T11:55:49.087Z"
+    }
+  ],
+  "paymentOrders": [
+    {
+      "id": "upi_412398471201",
+      "razorpayOrderId": "upi_412398471201",
+      "razorpayPaymentId": "412398471201",
+      "amountPaise": 1000,
+      "currency": "INR",
+      "userId": "usr_rahul",
+      "status": "paid",
+      "tripId": "trip_e780ff5db07a5966",
+      "createdAt": "2026-11-11T13:49:46.035Z",
+      "paidAt": "2026-11-11T13:49:46.035Z"
+    }
+  ]
+}
